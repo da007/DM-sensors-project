@@ -1,0 +1,16 @@
+{
+  "rows": 248502,
+  "columns": 23,
+  "sensors": 9,
+  "duplicates": 0,
+  "missing_sensor_values": 0,
+  "frozen_rows": 38785,
+  "zero_co2": 11,
+  "unlabeled_events": 639,
+  "events_without_class": 4024,
+  "single_row_experiments": 1,
+  "constant_columns": [
+    "Valid_Experiment"
+  ],
+  "ticks": 22803
+}

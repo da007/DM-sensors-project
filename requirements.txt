@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+scikit-learn
+xgboost
+mlxtend
+matplotlib
+joblib
+streamlit>=1.50
+plotly>=6
+pyarrow
